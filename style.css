@@ -59,12 +59,6 @@ body {
     margin-bottom: 20px; /* Espaço abaixo do título */
     font-size: 3em; /* Tamanho maior do texto */
 }
-.sobre-texto h3 {
-    color: rgb(255, 255, 255);
-    margin-top: 30px; /* Espaço acima do subtítulo */
-    margin-bottom: 4opx; /* Espaço abaixo do subtítulo */
-     font-size: 3em; /* Tamanho maior do texto */
-}
 .sobre-texto h4 {
     color: rgb(255, 255, 255); /* Cor branca do título */
     text-align: center;
@@ -85,13 +79,6 @@ body {
     gap: 20px; /* Espaço entre os cards */
 }
 /* Cada card de valor */
-.valor-card {
-    background-color: rgb(255, 255, 255); /* Fundo claro para destaque */
-    padding: 20px; /* Espaço interno do card */
-    border-radius: 10px; /* Bordas arredondadas */
-    flex: 1 1 200px; /*Responsivo: ocupa espaço e se ajusta */
-    box-shadow: 0 0 8px rgba(0,0,0,0.1); /* Sombra leve */
-}
 .valor-card img {
     width: 240px;
 }
